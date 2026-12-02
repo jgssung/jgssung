@@ -10,7 +10,7 @@
 | 해⁠외⁠인⁠턴⁠쉽⁠ ⁠실⁠무⁠교⁠육 | 2026.01.26.&nbsp;~&nbsp;30. | 소중한 SW특강: 바이브코딩을 활용한 스펙 주도 웹 애플리케이션 개발 | gemini와 antigravity를 이용한 풀스택 프로그래밍 활용법 학습 |
 | 해⁠외⁠인⁠턴⁠쉽 | 2026.02.01.&nbsp;~&nbsp;13. | 소프트웨어 중심 사업단 주도 인도네시아 해외인턴쉽 | TransTrack에서 졸음 분석 AI 개발 |
 | 캡⁠스⁠톤⁠디⁠자⁠인 | 2025.12.20.&nbsp;~&nbsp;26.12.04. | 한밭대학교 졸업작품 | Unity VR 창업 시뮬레이터 中 공공데이터 서버·API, SQLite 로컬 DB 캐싱, 배경·건물·간판·날씨 제작, 손님 대기열·입장, 캐릭터 손·팔, 테이블별 3D 사운드 |
-| 캡⁠스⁠톤⁠디⁠자⁠인⁠ ⁠소⁠상⁠공⁠인⁠진⁠흥⁠공⁠단⁠ ⁠대⁠상 | 2026.07.22.&nbsp;~&nbsp;26.09.21. | 공공데이터활용공모전 | Unity 기반 요식업 창업 VR 시뮬레이터(OpenKitchen) |
-| K⁠A⁠M⁠I⁠S⁠ ⁠참⁠가⁠상 | 2026.09.08.&nbsp;~&nbsp;26.10.30. | 2026년 KAMIS 활용사례 공모전 수상작 | Unity 기반 요식업 창업 VR 시뮬레이터(OpenKitchen) |
+| 캡⁠스⁠톤⁠디⁠자⁠인⁠ ⁠소⁠상⁠공⁠인⁠진⁠흥⁠공⁠단⁠ ⁠대⁠상 | 2026.07.22.&nbsp;~&nbsp;26.09.21. | 공공데이터활용공모전 | Unity 기반 요식업 창업 VR 시뮬레이터(OpenKitchen)[자료](https://www.smedaily.co.kr/news/articleView.html?idxno=363608) |
+| K⁠A⁠M⁠I⁠S⁠ ⁠참⁠가⁠상 | 2026.09.08.&nbsp;~&nbsp;26.10.30. | 2026년 KAMIS 활용사례 공모전 수상작 | Unity 기반 요식업 창업 VR 시뮬레이터(OpenKitchen)[자료](https://www.kamis.or.kr/customer/inform/notice/notice.do?action=detail&brdno=21&brdctsno=483714) |
 | 캡⁠스⁠톤⁠디⁠자⁠인⁠ ⁠경⁠진⁠대⁠회⁠ ⁠우⁠수⁠상 | 2026.11.12.&nbsp;~&nbsp;11.25. | 국립한밭대학교 산학협력 Fair 캡스톤디자인 경진대회 | Unity 기반 요식업 창업 VR 시뮬레이터(OpenKitchen) |
 | 대⁠학⁠생⁠ ⁠청⁠소⁠년⁠교⁠육⁠지⁠원⁠장⁠학⁠금 | 2026.04.19.&nbsp;~&nbsp;27.01.31. | 한국장학재단 사업 | 한국장학재단 청소년 교육지원사업 교육기부 멘토 [기사](https://www.ccdn.co.kr/news/articleView.html?idxno=1108404) |
